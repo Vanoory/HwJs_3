@@ -1,0 +1,20 @@
+{
+  "name": "hw_3",
+  "version": "1.0.0",
+  "description": "Навчальний портал на Express та Handlebars",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon index.js"
+  },
+  "keywords": [],
+  "author": "Vagin Vova",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "express-handlebars": "^9.0.1"
+  }
+}

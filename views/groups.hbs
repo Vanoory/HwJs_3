@@ -1,0 +1,21 @@
+{{#if isAdded}}
+    <script>alert("Групу додано!")</script>
+{{else if isExists}}
+    <script>alert("Така група вже існує!")</script>
+{{/if}}
+
+<div style="font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; max-width: 750px; padding: 20px;">
+    <h1 style="margin: 0 0 6px 0; font-size: 24px; color: #1e293b; font-weight: 700;">Групи</h1>
+    <ol type="1">
+        {{#each groups}}
+            <li style="margin: 0 0 0 0; font-size: 16px; color: #64748b;">{{this}}</li>
+        {{/each}}
+    </ol>
+    <hr>
+    <form action="/groups" method="post">
+        <input type="text" name="group" placeholder="Назва групи" required>
+        <button class="btn waves-effect waves-light" type="submit" name="name">
+            Додати
+        </button>
+    </form>
+</div>

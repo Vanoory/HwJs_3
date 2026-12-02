@@ -1,0 +1,11 @@
+{{#if isAdded}}
+    <script>alert("Студента додано!")</script>
+{{/if}}
+<div style="font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; max-width: 750px; padding: 20px;">
+    <h1 style="margin: 0 0 6px 0; font-size: 24px; color: #1e293b; font-weight: 700;">Студенти</h1>
+    <ol type="1">
+        {{#each students}}
+            <li style="margin: 0 0 0 0; font-size: 16px; color: #64748b;">{{this}}</li>
+        {{/each}}
+    </ol>
+</div>
